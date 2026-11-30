@@ -1,0 +1,7 @@
+{
+	"InstallScripts" : 
+	[
+		"/home/jlop/GestCont/build/cmake_install.cmake"
+	],
+	"Parallel" : false
+}

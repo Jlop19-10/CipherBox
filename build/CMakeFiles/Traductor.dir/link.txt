@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/Traductor.dir/link.d CMakeFiles/Traductor.dir/traductor/main.cpp.o CMakeFiles/Traductor.dir/traductor/cripto.cpp.o -o Traductor  libcomun.a /usr/lib/x86_64-linux-gnu/libsodium.so

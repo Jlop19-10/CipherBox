@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcomun.a CMakeFiles/comun.dir/comun/formato.cpp.o CMakeFiles/comun.dir/comun/terminal.cpp.o CMakeFiles/comun.dir/comun/ui.cpp.o
+/usr/bin/ranlib libcomun.a

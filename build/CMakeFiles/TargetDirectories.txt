@@ -1,0 +1,5 @@
+/home/jlop/GestCont/build/CMakeFiles/comun.dir
+/home/jlop/GestCont/build/CMakeFiles/Libro.dir
+/home/jlop/GestCont/build/CMakeFiles/Traductor.dir
+/home/jlop/GestCont/build/CMakeFiles/edit_cache.dir
+/home/jlop/GestCont/build/CMakeFiles/rebuild_cache.dir
