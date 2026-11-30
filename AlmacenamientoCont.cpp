@@ -56,11 +56,18 @@ void dibujarCaja(int fila, int col, int alto, int ancho, const string& titulo = 
     cout << "┘" << RESET;
 }
 
-void renderizarInterfaz(int seleccion, const vector<string>& opciones) {
+void limpiarPanelLateral() {
+    for (int fila = 5; fila <= 11; ++fila) {
+        moverCursor(fila, 46);
+        cout << string(21, ' ');
+    }
+}
+
+void renderizarInterfaz(int seleccion, const vector<string>& opciones, const string& tituloPanel, const string& ayudaInferior) {
     cout << "\033[2J\033[?25l";
 
     dibujarCaja(1, 1, 18, 70, "GestCont");
-    dibujarCaja(3, 3, 10, 40, "CATEGORIAS");
+    dibujarCaja(3, 3, 10, 40, tituloPanel);
     dibujarCaja(3, 44, 10, 25, "PANEL LATERAL");
 
     for (size_t i = 0; i < opciones.size(); ++i) {
@@ -77,7 +84,7 @@ void renderizarInterfaz(int seleccion, const vector<string>& opciones) {
 
     dibujarCaja(13, 3, 4, 66);
     moverCursor(14, 5);
-    cout << GRIS << "[↑/↓] Mover   [Enter] Seleccionar   [q] Salir" << RESET;
+    cout << GRIS << ayudaInferior << RESET;
 
     cout << flush;
 }
@@ -86,34 +93,113 @@ void setEcoTerminal(bool activar) {
     struct termios tty;
     tcgetattr(STDIN_FILENO, &tty);
     if (activar) {
-        tty.c_lflag |= ECHO;   // Vuelve a mostrar lo que escribes
+        tty.c_lflag |= ECHO;
     } else {
-        tty.c_lflag &= ~ECHO;  // Oculta lo que escribes en pantalla
+        tty.c_lflag &= ~ECHO;
     }
     tcsetattr(STDIN_FILENO, TCSANOW, &tty);
 }
 
+bool entrarSubmenuCategorias(const vector<string>& categ) {
+    int selCat = 0;
+    int totalCat = (int)categ.size();
 
+    while (true) {
+        renderizarInterfaz(selCat, categ, "CATEGORIAS", "[↑/↓] Mover   [Enter] Abrir   [v] Volver   [q] Salir");
+        char tecla = leerTecla();
+
+        if (tecla == 'q' || tecla == 'Q') {
+            return true;
+        } else if (tecla == 'v' || tecla == 'V') {
+            return false;
+        } else if (tecla == '\n') {
+            limpiarPanelLateral();
+            moverCursor(5, 46);
+            cout << VERDE << categ[selCat] << RESET;
+            moverCursor(7, 46);
+            cout << GRIS << "Sin registros aun." << RESET;
+            moverCursor(10, 46);
+            cout << BLANCO << "[v] Regresar" << RESET << flush;
+
+            while (true) {
+                char t = leerTecla();
+                if (t == 'v' || t == 'V') break;
+                if (t == 'q' || t == 'Q') return true;
+            }
+        } else if (tecla == '\033') {
+            char corchete = leerTecla();
+            char direccion = leerTecla();
+            if (corchete == '[') {
+                if (direccion == 'A') {
+                    selCat = (selCat - 1 + totalCat) % totalCat;
+                } else if (direccion == 'B') {
+                    selCat = (selCat + 1) % totalCat;
+                }
+            }
+        }
+    }
+}
+
+bool entrarRegistroClave(const vector<string>& categ) {
+    int selCat = 0;
+    int totalCat = (int)categ.size();
+
+    while (true) {
+        renderizarInterfaz(selCat, categ, "ELEGIR CATEGORIA", "[↑/↓] Mover   [Enter] Registrar   [v] Volver   [q] Salir");
+        char tecla = leerTecla();
+
+        if (tecla == 'q' || tecla == 'Q') {
+            return true;
+        } else if (tecla == 'v' || tecla == 'V') {
+            return false;
+        } else if (tecla == '\n') {
+            limpiarPanelLateral();
+            moverCursor(5, 46);
+            cout << VERDE << "Nueva en: " << categ[selCat] << RESET;
+            moverCursor(7, 46);
+            cout << GRIS << "Guardado temporal." << RESET;
+            moverCursor(10, 46);
+            cout << BLANCO << "[v] Regresar" << RESET << flush;
+
+            while (true) {
+                char t = leerTecla();
+                if (t == 'v' || t == 'V') break;
+                if (t == 'q' || t == 'Q') return true;
+            }
+        } else if (tecla == '\033') {
+            char corchete = leerTecla();
+            char direccion = leerTecla();
+            if (corchete == '[') {
+                if (direccion == 'A') {
+                    selCat = (selCat - 1 + totalCat) % totalCat;
+                } else if (direccion == 'B') {
+                    selCat = (selCat + 1) % totalCat;
+                }
+            }
+        }
+    }
+}
 
 int main() {
     cout << "\033[2J\033[3J\033[H" << flush;
-    int intent=0;
+    int intent = 0;
     string tclave;
-    while(tclave != CLAVE){
-        cout<<"Ingrese Clave:";
+    while (tclave != CLAVE) {
+        cout << "Ingrese Clave:";
         setEcoTerminal(false);
         getline(cin, tclave);
         setEcoTerminal(true);
         intent++;
         cout << "\033[2J\033[3J\033[H" << flush;
-        if(intent == 5){
-            cout<<"LIMITE ALCANZADO..."<<endl;
+        if (intent == 5) {
+            cout << "LIMITE ALCANZADO..." << endl;
             this_thread::sleep_for(chrono::seconds(5));
             cout << "\033[2J\033[3J\033[H" << flush;
             return 0;
         }
     }
-     vector<string> inicio = {
+
+    vector<string> inicio = {
         "Registrar Nueva Clave",
         "Ver Todos Los Registros",
         "Salir"
@@ -126,21 +212,23 @@ int main() {
         "Juegos"
     };
 
-
     int seleccion = 0;
     int totalInicio = (int)inicio.size();
 
     while (true) {
-        renderizarInterfaz(seleccion, inicio);
+        renderizarInterfaz(seleccion, inicio, "INICIO", "[↑/↓] Mover   [Enter] Seleccionar   [q] Salir");
         char tecla = leerTecla();
 
         if (tecla == 'q' || tecla == 'Q') {
             break;
         } else if (tecla == '\n') {
-            if(seleccion == 1){
-                renderizarInterfaz(seleccion, categ);
+            if (seleccion == 0) {
+                if (entrarRegistroClave(categ)) break;
+            } else if (seleccion == 1) {
+                if (entrarSubmenuCategorias(categ)) break;
+            } else if (seleccion == 2) {
+                break;
             }
-
         } else if (tecla == '\033') {
             char corchete = leerTecla();
             char direccion = leerTecla();
