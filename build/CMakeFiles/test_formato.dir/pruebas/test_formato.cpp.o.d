@@ -1,6 +1,6 @@
 CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o: \
- /home/jlop/GestCont/pruebas/test_formato.cpp /usr/include/stdc-predef.h \
- /home/jlop/GestCont/comun/formato.h /usr/include/c++/15/array \
+ /home/jlop/CipherBox/pruebas/test_formato.cpp /usr/include/stdc-predef.h \
+ /home/jlop/CipherBox/comun/formato.h /usr/include/c++/15/array \
  /usr/include/c++/15/compare /usr/include/c++/15/bits/version.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/os_defines.h \

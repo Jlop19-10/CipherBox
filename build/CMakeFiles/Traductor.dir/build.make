@@ -53,10 +53,10 @@ RM = /usr/bin/cmake -E rm -f
 EQUALS = =
 
 # The top-level source directory on which CMake was run.
-CMAKE_SOURCE_DIR = /home/jlop/GestCont
+CMAKE_SOURCE_DIR = /home/jlop/CipherBox
 
 # The top-level build directory on which CMake was run.
-CMAKE_BINARY_DIR = /home/jlop/GestCont/build
+CMAKE_BINARY_DIR = /home/jlop/CipherBox/build
 
 # Include any dependencies generated for this target.
 include CMakeFiles/Traductor.dir/depend.make
@@ -73,32 +73,32 @@ CMakeFiles/Traductor.dir/codegen:
 .PHONY : CMakeFiles/Traductor.dir/codegen
 
 CMakeFiles/Traductor.dir/traductor/main.cpp.o: CMakeFiles/Traductor.dir/flags.make
-CMakeFiles/Traductor.dir/traductor/main.cpp.o: /home/jlop/GestCont/traductor/main.cpp
+CMakeFiles/Traductor.dir/traductor/main.cpp.o: /home/jlop/CipherBox/traductor/main.cpp
 CMakeFiles/Traductor.dir/traductor/main.cpp.o: CMakeFiles/Traductor.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/jlop/GestCont/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/Traductor.dir/traductor/main.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Traductor.dir/traductor/main.cpp.o -MF CMakeFiles/Traductor.dir/traductor/main.cpp.o.d -o CMakeFiles/Traductor.dir/traductor/main.cpp.o -c /home/jlop/GestCont/traductor/main.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/jlop/CipherBox/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_1) "Building CXX object CMakeFiles/Traductor.dir/traductor/main.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Traductor.dir/traductor/main.cpp.o -MF CMakeFiles/Traductor.dir/traductor/main.cpp.o.d -o CMakeFiles/Traductor.dir/traductor/main.cpp.o -c /home/jlop/CipherBox/traductor/main.cpp
 
 CMakeFiles/Traductor.dir/traductor/main.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Traductor.dir/traductor/main.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jlop/GestCont/traductor/main.cpp > CMakeFiles/Traductor.dir/traductor/main.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jlop/CipherBox/traductor/main.cpp > CMakeFiles/Traductor.dir/traductor/main.cpp.i
 
 CMakeFiles/Traductor.dir/traductor/main.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Traductor.dir/traductor/main.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jlop/GestCont/traductor/main.cpp -o CMakeFiles/Traductor.dir/traductor/main.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jlop/CipherBox/traductor/main.cpp -o CMakeFiles/Traductor.dir/traductor/main.cpp.s
 
 CMakeFiles/Traductor.dir/traductor/cripto.cpp.o: CMakeFiles/Traductor.dir/flags.make
-CMakeFiles/Traductor.dir/traductor/cripto.cpp.o: /home/jlop/GestCont/traductor/cripto.cpp
+CMakeFiles/Traductor.dir/traductor/cripto.cpp.o: /home/jlop/CipherBox/traductor/cripto.cpp
 CMakeFiles/Traductor.dir/traductor/cripto.cpp.o: CMakeFiles/Traductor.dir/compiler_depend.ts
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/jlop/GestCont/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/Traductor.dir/traductor/cripto.cpp.o"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Traductor.dir/traductor/cripto.cpp.o -MF CMakeFiles/Traductor.dir/traductor/cripto.cpp.o.d -o CMakeFiles/Traductor.dir/traductor/cripto.cpp.o -c /home/jlop/GestCont/traductor/cripto.cpp
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --progress-dir=/home/jlop/CipherBox/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_2) "Building CXX object CMakeFiles/Traductor.dir/traductor/cripto.cpp.o"
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -MD -MT CMakeFiles/Traductor.dir/traductor/cripto.cpp.o -MF CMakeFiles/Traductor.dir/traductor/cripto.cpp.o.d -o CMakeFiles/Traductor.dir/traductor/cripto.cpp.o -c /home/jlop/CipherBox/traductor/cripto.cpp
 
 CMakeFiles/Traductor.dir/traductor/cripto.cpp.i: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Preprocessing CXX source to CMakeFiles/Traductor.dir/traductor/cripto.cpp.i"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jlop/GestCont/traductor/cripto.cpp > CMakeFiles/Traductor.dir/traductor/cripto.cpp.i
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -E /home/jlop/CipherBox/traductor/cripto.cpp > CMakeFiles/Traductor.dir/traductor/cripto.cpp.i
 
 CMakeFiles/Traductor.dir/traductor/cripto.cpp.s: cmake_force
 	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green "Compiling CXX source to assembly CMakeFiles/Traductor.dir/traductor/cripto.cpp.s"
-	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jlop/GestCont/traductor/cripto.cpp -o CMakeFiles/Traductor.dir/traductor/cripto.cpp.s
+	/usr/bin/c++ $(CXX_DEFINES) $(CXX_INCLUDES) $(CXX_FLAGS) -S /home/jlop/CipherBox/traductor/cripto.cpp -o CMakeFiles/Traductor.dir/traductor/cripto.cpp.s
 
 # Object files for target Traductor
 Traductor_OBJECTS = \
@@ -115,7 +115,7 @@ Traductor: CMakeFiles/Traductor.dir/compiler_depend.ts
 Traductor: libcomun.a
 Traductor: /usr/lib/x86_64-linux-gnu/libsodium.so
 Traductor: CMakeFiles/Traductor.dir/link.txt
-	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/jlop/GestCont/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable Traductor"
+	@$(CMAKE_COMMAND) -E cmake_echo_color "--switch=$(COLOR)" --green --bold --progress-dir=/home/jlop/CipherBox/build/CMakeFiles --progress-num=$(CMAKE_PROGRESS_3) "Linking CXX executable Traductor"
 	$(CMAKE_COMMAND) -E cmake_link_script CMakeFiles/Traductor.dir/link.txt --verbose=$(VERBOSE)
 
 # Rule to build all files generated by this target.
@@ -127,6 +127,6 @@ CMakeFiles/Traductor.dir/clean:
 .PHONY : CMakeFiles/Traductor.dir/clean
 
 CMakeFiles/Traductor.dir/depend:
-	cd /home/jlop/GestCont/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/jlop/GestCont /home/jlop/GestCont /home/jlop/GestCont/build /home/jlop/GestCont/build /home/jlop/GestCont/build/CMakeFiles/Traductor.dir/DependInfo.cmake "--color=$(COLOR)" Traductor
+	cd /home/jlop/CipherBox/build && $(CMAKE_COMMAND) -E cmake_depends "Unix Makefiles" /home/jlop/CipherBox /home/jlop/CipherBox /home/jlop/CipherBox/build /home/jlop/CipherBox/build /home/jlop/CipherBox/build/CMakeFiles/Traductor.dir/DependInfo.cmake "--color=$(COLOR)" Traductor
 .PHONY : CMakeFiles/Traductor.dir/depend
 

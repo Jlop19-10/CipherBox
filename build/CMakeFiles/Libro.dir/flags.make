@@ -4,7 +4,7 @@
 # compile CXX with /usr/bin/c++
 CXX_DEFINES = 
 
-CXX_INCLUDES = -I/home/jlop/GestCont/comun
+CXX_INCLUDES = -I/home/jlop/CipherBox/comun
 
 CXX_FLAGS = -std=gnu++17 -Wall -Wextra
 

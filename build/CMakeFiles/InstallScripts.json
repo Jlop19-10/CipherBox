@@ -1,7 +1,7 @@
 {
 	"InstallScripts" : 
 	[
-		"/home/jlop/GestCont/build/cmake_install.cmake"
+		"/home/jlop/CipherBox/build/cmake_install.cmake"
 	],
 	"Parallel" : false
 }

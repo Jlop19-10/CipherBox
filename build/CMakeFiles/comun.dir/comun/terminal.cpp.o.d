@@ -1,6 +1,6 @@
 CMakeFiles/comun.dir/comun/terminal.cpp.o: \
- /home/jlop/GestCont/comun/terminal.cpp /usr/include/stdc-predef.h \
- /home/jlop/GestCont/comun/terminal.h /usr/include/c++/15/string \
+ /home/jlop/CipherBox/comun/terminal.cpp /usr/include/stdc-predef.h \
+ /home/jlop/CipherBox/comun/terminal.h /usr/include/c++/15/string \
  /usr/include/c++/15/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/os_defines.h \

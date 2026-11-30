@@ -1,5 +1,5 @@
-CMakeFiles/comun.dir/comun/ui.cpp.o: /home/jlop/GestCont/comun/ui.cpp \
- /usr/include/stdc-predef.h /home/jlop/GestCont/comun/ui.h \
+CMakeFiles/comun.dir/comun/ui.cpp.o: /home/jlop/CipherBox/comun/ui.cpp \
+ /usr/include/stdc-predef.h /home/jlop/CipherBox/comun/ui.h \
  /usr/include/c++/15/string /usr/include/c++/15/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/os_defines.h \
@@ -119,10 +119,11 @@ CMakeFiles/comun.dir/comun/ui.cpp.o: /home/jlop/GestCont/comun/ui.cpp \
  /usr/include/c++/15/vector /usr/include/c++/15/bits/stl_uninitialized.h \
  /usr/include/c++/15/bits/stl_vector.h \
  /usr/include/c++/15/bits/stl_bvector.h \
- /usr/include/c++/15/bits/vector.tcc /home/jlop/GestCont/comun/terminal.h \
- /usr/include/c++/15/iostream /usr/include/c++/15/ostream \
- /usr/include/c++/15/bits/ostream.h /usr/include/c++/15/ios \
- /usr/include/c++/15/exception /usr/include/c++/15/bits/exception_ptr.h \
+ /usr/include/c++/15/bits/vector.tcc \
+ /home/jlop/CipherBox/comun/terminal.h /usr/include/c++/15/iostream \
+ /usr/include/c++/15/ostream /usr/include/c++/15/bits/ostream.h \
+ /usr/include/c++/15/ios /usr/include/c++/15/exception \
+ /usr/include/c++/15/bits/exception_ptr.h \
  /usr/include/c++/15/bits/cxxabi_init_exception.h \
  /usr/include/c++/15/typeinfo /usr/include/c++/15/bits/nested_exception.h \
  /usr/include/c++/15/bits/ios_base.h /usr/include/c++/15/ext/atomicity.h \

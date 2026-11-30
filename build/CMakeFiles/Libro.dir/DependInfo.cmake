@@ -8,7 +8,7 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/jlop/GestCont/libro/main.cpp" "CMakeFiles/Libro.dir/libro/main.cpp.o" "gcc" "CMakeFiles/Libro.dir/libro/main.cpp.o.d"
+  "/home/jlop/CipherBox/libro/main.cpp" "CMakeFiles/Libro.dir/libro/main.cpp.o" "gcc" "CMakeFiles/Libro.dir/libro/main.cpp.o.d"
   "" "Libro" "gcc" "CMakeFiles/Libro.dir/link.d"
   )
 

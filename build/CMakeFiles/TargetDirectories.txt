@@ -1,6 +1,6 @@
-/home/jlop/GestCont/build/CMakeFiles/comun.dir
-/home/jlop/GestCont/build/CMakeFiles/Libro.dir
-/home/jlop/GestCont/build/CMakeFiles/Traductor.dir
-/home/jlop/GestCont/build/CMakeFiles/test_formato.dir
-/home/jlop/GestCont/build/CMakeFiles/edit_cache.dir
-/home/jlop/GestCont/build/CMakeFiles/rebuild_cache.dir
+/home/jlop/CipherBox/build/CMakeFiles/comun.dir
+/home/jlop/CipherBox/build/CMakeFiles/Libro.dir
+/home/jlop/CipherBox/build/CMakeFiles/Traductor.dir
+/home/jlop/CipherBox/build/CMakeFiles/test_formato.dir
+/home/jlop/CipherBox/build/CMakeFiles/edit_cache.dir
+/home/jlop/CipherBox/build/CMakeFiles/rebuild_cache.dir

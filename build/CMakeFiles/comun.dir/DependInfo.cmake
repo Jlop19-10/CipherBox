@@ -8,9 +8,9 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/jlop/GestCont/comun/formato.cpp" "CMakeFiles/comun.dir/comun/formato.cpp.o" "gcc" "CMakeFiles/comun.dir/comun/formato.cpp.o.d"
-  "/home/jlop/GestCont/comun/terminal.cpp" "CMakeFiles/comun.dir/comun/terminal.cpp.o" "gcc" "CMakeFiles/comun.dir/comun/terminal.cpp.o.d"
-  "/home/jlop/GestCont/comun/ui.cpp" "CMakeFiles/comun.dir/comun/ui.cpp.o" "gcc" "CMakeFiles/comun.dir/comun/ui.cpp.o.d"
+  "/home/jlop/CipherBox/comun/formato.cpp" "CMakeFiles/comun.dir/comun/formato.cpp.o" "gcc" "CMakeFiles/comun.dir/comun/formato.cpp.o.d"
+  "/home/jlop/CipherBox/comun/terminal.cpp" "CMakeFiles/comun.dir/comun/terminal.cpp.o" "gcc" "CMakeFiles/comun.dir/comun/terminal.cpp.o.d"
+  "/home/jlop/CipherBox/comun/ui.cpp" "CMakeFiles/comun.dir/comun/ui.cpp.o" "gcc" "CMakeFiles/comun.dir/comun/ui.cpp.o.d"
   )
 
 # Targets to which this target links which contain Fortran sources.

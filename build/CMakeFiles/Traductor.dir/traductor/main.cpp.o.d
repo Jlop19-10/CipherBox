@@ -1,6 +1,6 @@
 CMakeFiles/Traductor.dir/traductor/main.cpp.o: \
- /home/jlop/GestCont/traductor/main.cpp /usr/include/stdc-predef.h \
- /home/jlop/GestCont/comun/terminal.h /usr/include/c++/15/string \
+ /home/jlop/CipherBox/traductor/main.cpp /usr/include/stdc-predef.h \
+ /home/jlop/CipherBox/comun/terminal.h /usr/include/c++/15/string \
  /usr/include/c++/15/bits/requires_hosted.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h \
  /usr/include/x86_64-linux-gnu/c++/15/bits/os_defines.h \
@@ -117,7 +117,7 @@ CMakeFiles/Traductor.dir/traductor/main.cpp.o: \
  /usr/include/c++/15/bits/memory_resource.h /usr/include/c++/15/cstddef \
  /usr/include/c++/15/bits/uses_allocator.h \
  /usr/include/c++/15/bits/uses_allocator_args.h /usr/include/c++/15/tuple \
- /home/jlop/GestCont/comun/ui.h /usr/include/c++/15/vector \
+ /home/jlop/CipherBox/comun/ui.h /usr/include/c++/15/vector \
  /usr/include/c++/15/bits/stl_uninitialized.h \
  /usr/include/c++/15/bits/stl_vector.h \
  /usr/include/c++/15/bits/stl_bvector.h \

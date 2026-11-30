@@ -8,8 +8,8 @@ set(CMAKE_DEPENDS_LANGUAGES
 
 # The set of dependency files which are needed:
 set(CMAKE_DEPENDS_DEPENDENCY_FILES
-  "/home/jlop/GestCont/traductor/cripto.cpp" "CMakeFiles/Traductor.dir/traductor/cripto.cpp.o" "gcc" "CMakeFiles/Traductor.dir/traductor/cripto.cpp.o.d"
-  "/home/jlop/GestCont/traductor/main.cpp" "CMakeFiles/Traductor.dir/traductor/main.cpp.o" "gcc" "CMakeFiles/Traductor.dir/traductor/main.cpp.o.d"
+  "/home/jlop/CipherBox/traductor/cripto.cpp" "CMakeFiles/Traductor.dir/traductor/cripto.cpp.o" "gcc" "CMakeFiles/Traductor.dir/traductor/cripto.cpp.o.d"
+  "/home/jlop/CipherBox/traductor/main.cpp" "CMakeFiles/Traductor.dir/traductor/main.cpp.o" "gcc" "CMakeFiles/Traductor.dir/traductor/main.cpp.o.d"
   "" "Traductor" "gcc" "CMakeFiles/Traductor.dir/link.d"
   )
 
