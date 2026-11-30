@@ -28,3 +28,6 @@ endif()
 
 add_executable(Traductor traductor/main.cpp traductor/cripto.cpp)
 target_link_libraries(Traductor PRIVATE comun ${SODIUM_LIB})
+
+add_executable(test_formato pruebas/test_formato.cpp)
+target_link_libraries(test_formato PRIVATE comun)

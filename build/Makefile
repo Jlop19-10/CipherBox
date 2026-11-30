@@ -155,6 +155,19 @@ Traductor/fast:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Traductor.dir/build.make CMakeFiles/Traductor.dir/build
 .PHONY : Traductor/fast
 
+#=============================================================================
+# Target rules for targets named test_formato
+
+# Build rule for target.
+test_formato: cmake_check_build_system
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/Makefile2 test_formato
+.PHONY : test_formato
+
+# fast build rule for target.
+test_formato/fast:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_formato.dir/build.make CMakeFiles/test_formato.dir/build
+.PHONY : test_formato/fast
+
 comun/formato.o: comun/formato.cpp.o
 .PHONY : comun/formato.o
 
@@ -251,6 +264,30 @@ libro/main.cpp.s:
 	$(MAKE) $(MAKESILENT) -f CMakeFiles/Libro.dir/build.make CMakeFiles/Libro.dir/libro/main.cpp.s
 .PHONY : libro/main.cpp.s
 
+pruebas/test_formato.o: pruebas/test_formato.cpp.o
+.PHONY : pruebas/test_formato.o
+
+# target to build an object file
+pruebas/test_formato.cpp.o:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_formato.dir/build.make CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o
+.PHONY : pruebas/test_formato.cpp.o
+
+pruebas/test_formato.i: pruebas/test_formato.cpp.i
+.PHONY : pruebas/test_formato.i
+
+# target to preprocess a source file
+pruebas/test_formato.cpp.i:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_formato.dir/build.make CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.i
+.PHONY : pruebas/test_formato.cpp.i
+
+pruebas/test_formato.s: pruebas/test_formato.cpp.s
+.PHONY : pruebas/test_formato.s
+
+# target to generate assembly for a file
+pruebas/test_formato.cpp.s:
+	$(MAKE) $(MAKESILENT) -f CMakeFiles/test_formato.dir/build.make CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.s
+.PHONY : pruebas/test_formato.cpp.s
+
 traductor/cripto.o: traductor/cripto.cpp.o
 .PHONY : traductor/cripto.o
 
@@ -310,6 +347,7 @@ help:
 	@echo "... Libro"
 	@echo "... Traductor"
 	@echo "... comun"
+	@echo "... test_formato"
 	@echo "... comun/formato.o"
 	@echo "... comun/formato.i"
 	@echo "... comun/formato.s"
@@ -322,6 +360,9 @@ help:
 	@echo "... libro/main.o"
 	@echo "... libro/main.i"
 	@echo "... libro/main.s"
+	@echo "... pruebas/test_formato.o"
+	@echo "... pruebas/test_formato.i"
+	@echo "... pruebas/test_formato.s"
 	@echo "... traductor/cripto.o"
 	@echo "... traductor/cripto.i"
 	@echo "... traductor/cripto.s"

@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/test_formato.dir/link.d CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o -o test_formato  libcomun.a
