@@ -1,5 +1,18 @@
+.PHONY: all run libro test clean
+
 all:
-	g++ -Wall -Wextra AlmacenamientoCont.cpp -o cont
+	cmake -S . -B build
+	cmake --build build
 
 run: all
-	./cont
+	./build/Traductor
+
+libro: all
+	./build/Libro
+
+test: all
+	./build/test_formato
+	./build/test_cripto
+
+clean:
+	rm -rf build

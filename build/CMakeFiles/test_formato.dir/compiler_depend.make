@@ -22,6 +22,7 @@ CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o: /home/jlop/GestCont/prue
   /usr/include/c++/15/bits/basic_string.tcc \
   /usr/include/c++/15/bits/char_traits.h \
   /usr/include/c++/15/bits/charconv.h \
+  /usr/include/c++/15/bits/codecvt.h \
   /usr/include/c++/15/bits/concept_check.h \
   /usr/include/c++/15/bits/cpp_type_traits.h \
   /usr/include/c++/15/bits/cxxabi_forced.h \
@@ -29,6 +30,7 @@ CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o: /home/jlop/GestCont/prue
   /usr/include/c++/15/bits/exception.h \
   /usr/include/c++/15/bits/exception_defines.h \
   /usr/include/c++/15/bits/exception_ptr.h \
+  /usr/include/c++/15/bits/fstream.tcc \
   /usr/include/c++/15/bits/functexcept.h \
   /usr/include/c++/15/bits/functional_hash.h \
   /usr/include/c++/15/bits/hash_bytes.h \
@@ -94,6 +96,7 @@ CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o: /home/jlop/GestCont/prue
   /usr/include/c++/15/ext/numeric_traits.h \
   /usr/include/c++/15/ext/string_conversions.h \
   /usr/include/c++/15/ext/type_traits.h \
+  /usr/include/c++/15/fstream \
   /usr/include/c++/15/initializer_list \
   /usr/include/c++/15/ios \
   /usr/include/c++/15/iosfwd \
@@ -198,8 +201,10 @@ CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o: /home/jlop/GestCont/prue
   /usr/include/x86_64-linux-gnu/bits/wctype-wchar.h \
   /usr/include/x86_64-linux-gnu/bits/wordsize.h \
   /usr/include/x86_64-linux-gnu/c++/15/bits/atomic_word.h \
+  /usr/include/x86_64-linux-gnu/c++/15/bits/basic_file.h \
   /usr/include/x86_64-linux-gnu/c++/15/bits/c++allocator.h \
   /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h \
+  /usr/include/x86_64-linux-gnu/c++/15/bits/c++io.h \
   /usr/include/x86_64-linux-gnu/c++/15/bits/c++locale.h \
   /usr/include/x86_64-linux-gnu/c++/15/bits/cpu_defines.h \
   /usr/include/x86_64-linux-gnu/c++/15/bits/ctype_base.h \
@@ -218,6 +223,43 @@ CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o: /home/jlop/GestCont/prue
   /usr/lib/gcc/x86_64-linux-gnu/15/include/stddef.h \
   /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h
 
+test_formato: /lib64/ld-linux-x86-64.so.2 \
+  /usr/lib/x86_64-linux-gnu/Scrt1.o \
+  /usr/lib/x86_64-linux-gnu/crti.o \
+  /usr/lib/x86_64-linux-gnu/crtn.o \
+  /usr/lib/x86_64-linux-gnu/libc.so \
+  /usr/lib/x86_64-linux-gnu/libgcc_s.so.1 \
+  /usr/lib/x86_64-linux-gnu/libm.so \
+  /usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o \
+  /usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o \
+  /usr/lib/gcc/x86_64-linux-gnu/15/libgcc.a \
+  /usr/lib/gcc/x86_64-linux-gnu/15/libgcc_s.so \
+  /usr/lib/gcc/x86_64-linux-gnu/15/libstdc++.so \
+  /usr/lib/x86_64-linux-gnu/libc.so.6 \
+  /usr/lib/x86_64-linux-gnu/libc_nonshared.a \
+  /usr/lib/x86_64-linux-gnu/libm.so.6 \
+  /usr/lib/x86_64-linux-gnu/libmvec.so.1 \
+  CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o \
+  libcomun.a
+
+
+/usr/lib/x86_64-linux-gnu/libc_nonshared.a:
+
+/usr/lib/x86_64-linux-gnu/libc.so.6:
+
+/usr/lib/gcc/x86_64-linux-gnu/15/libstdc++.so:
+
+/usr/lib/gcc/x86_64-linux-gnu/15/libgcc_s.so:
+
+/usr/lib/gcc/x86_64-linux-gnu/15/libgcc.a:
+
+/usr/lib/x86_64-linux-gnu/libm.so:
+
+/usr/lib/x86_64-linux-gnu/crtn.o:
+
+/usr/lib/x86_64-linux-gnu/crti.o:
+
+/usr/lib/x86_64-linux-gnu/Scrt1.o:
 
 /usr/lib/gcc/x86_64-linux-gnu/15/include/stdint.h:
 
@@ -225,19 +267,29 @@ CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o: /home/jlop/GestCont/prue
 
 /usr/include/x86_64-linux-gnu/c++/15/bits/error_constants.h:
 
+/usr/lib/gcc/x86_64-linux-gnu/15/crtendS.o:
+
 /usr/include/x86_64-linux-gnu/c++/15/bits/cpu_defines.h:
+
+/usr/lib/x86_64-linux-gnu/libgcc_s.so.1:
 
 /usr/include/x86_64-linux-gnu/c++/15/bits/c++locale.h:
 
 /usr/include/x86_64-linux-gnu/c++/15/bits/c++config.h:
 
+CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o:
+
 /usr/include/x86_64-linux-gnu/c++/15/bits/c++allocator.h:
+
+/usr/include/x86_64-linux-gnu/c++/15/bits/basic_file.h:
 
 /usr/include/x86_64-linux-gnu/c++/15/bits/atomic_word.h:
 
 /usr/include/x86_64-linux-gnu/bits/wordsize.h:
 
 /usr/include/x86_64-linux-gnu/bits/waitflags.h:
+
+/usr/include/x86_64-linux-gnu/c++/15/bits/c++io.h:
 
 /usr/include/x86_64-linux-gnu/bits/typesizes.h:
 
@@ -268,8 +320,6 @@ CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o: /home/jlop/GestCont/prue
 /usr/include/x86_64-linux-gnu/bits/types/__mbstate_t.h:
 
 /usr/include/x86_64-linux-gnu/bits/types/__fpos_t.h:
-
-/usr/include/x86_64-linux-gnu/bits/timesize.h:
 
 /usr/include/x86_64-linux-gnu/bits/time64.h:
 
@@ -333,9 +383,9 @@ CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o: /home/jlop/GestCont/prue
 
 /usr/include/time.h:
 
-/usr/include/alloca.h:
+/usr/include/stdlib.h:
 
-/usr/include/features.h:
+/usr/include/stdio.h:
 
 /usr/include/x86_64-linux-gnu/bits/time.h:
 
@@ -344,6 +394,8 @@ CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o: /home/jlop/GestCont/prue
 /usr/include/c++/15/ostream:
 
 /usr/include/asm-generic/bitsperlong.h:
+
+/usr/lib/x86_64-linux-gnu/libm.so.6:
 
 /usr/include/c++/15/debug/assertions.h:
 
@@ -360,8 +412,6 @@ CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o: /home/jlop/GestCont/prue
 /home/jlop/GestCont/pruebas/test_formato.cpp:
 
 /usr/include/c++/15/bits/ostream.tcc:
-
-/usr/include/c++/15/bits/ostream.h:
 
 /usr/include/x86_64-linux-gnu/bits/long-double.h:
 
@@ -381,9 +431,13 @@ CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o: /home/jlop/GestCont/prue
 
 /usr/include/c++/15/bits/alloc_traits.h:
 
+/usr/include/c++/15/bits/fstream.tcc:
+
 /usr/include/c++/15/type_traits:
 
 /usr/include/c++/15/bits/refwrap.h:
+
+/lib64/ld-linux-x86-64.so.2:
 
 /usr/include/x86_64-linux-gnu/bits/types/time_t.h:
 
@@ -395,6 +449,8 @@ CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o: /home/jlop/GestCont/prue
 
 /usr/include/c++/15/bits/vector.tcc:
 
+/usr/include/c++/15/bits/functexcept.h:
+
 /usr/include/c++/15/backward/binders.h:
 
 /usr/include/c++/15/bits/uses_allocator_args.h:
@@ -403,13 +459,7 @@ CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o: /home/jlop/GestCont/prue
 
 /usr/include/asm-generic/int-ll64.h:
 
-/usr/include/stdlib.h:
-
 /usr/include/c++/15/bits/range_access.h:
-
-/usr/include/c++/15/bits/locale_facets.tcc:
-
-/usr/include/ctype.h:
 
 /usr/include/c++/15/cstddef:
 
@@ -426,6 +476,12 @@ CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o: /home/jlop/GestCont/prue
 /usr/lib/gcc/x86_64-linux-gnu/15/include/stddef.h:
 
 /usr/include/c++/15/bits/cxxabi_init_exception.h:
+
+/usr/lib/x86_64-linux-gnu/libmvec.so.1:
+
+/usr/include/c++/15/bits/ostream.h:
+
+/usr/include/c++/15/fstream:
 
 /usr/include/c++/15/iostream:
 
@@ -455,17 +511,21 @@ CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o: /home/jlop/GestCont/prue
 
 /usr/include/c++/15/bits/localefwd.h:
 
-/usr/include/c++/15/bits/functexcept.h:
-
 /usr/include/x86_64-linux-gnu/asm/posix_types_64.h:
 
 /usr/include/asm-generic/types.h:
 
 /usr/include/asm-generic/errno-base.h:
 
+/usr/include/x86_64-linux-gnu/bits/timesize.h:
+
+/usr/include/c++/15/bits/codecvt.h:
+
 /usr/include/c++/15/initializer_list:
 
 /usr/include/c++/15/bits/exception.h:
+
+/usr/include/alloca.h:
 
 /usr/include/c++/15/bits/allocator.h:
 
@@ -476,6 +536,12 @@ CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o: /home/jlop/GestCont/prue
 /usr/include/x86_64-linux-gnu/sys/single_threaded.h:
 
 /usr/include/c++/15/bits/stl_iterator_base_types.h:
+
+/usr/include/ctype.h:
+
+/usr/include/c++/15/bits/locale_facets.tcc:
+
+/usr/include/features.h:
 
 /usr/include/asm-generic/errno.h:
 
@@ -542,6 +608,8 @@ CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o: /home/jlop/GestCont/prue
 /usr/include/c++/15/bits/string_view.tcc:
 
 /usr/include/c++/15/bits/utility.h:
+
+/usr/lib/x86_64-linux-gnu/libc.so:
 
 /usr/include/c++/15/cerrno:
 
@@ -621,9 +689,9 @@ CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o: /home/jlop/GestCont/prue
 
 /usr/include/c++/15/string_view:
 
-/usr/include/c++/15/bits/stl_iterator.h:
-
 /usr/include/c++/15/bits/stl_bvector.h:
+
+/usr/include/c++/15/bits/stl_iterator.h:
 
 /usr/include/c++/15/vector:
 
@@ -641,12 +709,14 @@ CMakeFiles/test_formato.dir/pruebas/test_formato.cpp.o: /home/jlop/GestCont/prue
 
 /usr/include/linux/types.h:
 
+libcomun.a:
+
 /usr/include/x86_64-linux-gnu/bits/pthreadtypes-arch.h:
 
 /usr/include/x86_64-linux-gnu/asm/bitsperlong.h:
 
 /usr/include/locale.h:
 
-/usr/include/sched.h:
+/usr/lib/gcc/x86_64-linux-gnu/15/crtbeginS.o:
 
-/usr/include/stdio.h:
+/usr/include/sched.h:
